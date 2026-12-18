@@ -47,15 +47,15 @@ def _send_react(chat_id, text, big=True, **kwargs):
     except Exception as e:
         print(f"[SEND_REACT] {e}")
 
-BOT_TOKEN = "9216771926:AAH-ymb7tsC8flSVf0V2g8X1ZNCe5ODkUfA"
+BOT_TOKEN = "9216771926:AAF5i3w3BtgyQLdcOghoX4npmrQ8V029nzM"
 OWNER_ID = 8589034769
 FREE_CREDITS = 3         # Starting credits (new users ko sirf 3 milenge) - DO NOT CHANGE
 FREE_CREDITS_BOT = 3    # Bot (private) users ke liye max free usage
 FREE_CREDITS_GROUP = 3  # Group users ke liye max free usage
 REFERRAL_BONUS = 2       # Har refer pe 2 credits milenge referrer ko
 BOT_CLONE_REFERRAL_REQUIRED = 30
-LOG_CHANNEL_ID   = -1004391201029  # @databasefelix - all logs go here now
-TOKEN_LOG_GROUP  = -1004391201029  # @databasefelix
+LOG_CHANNEL_ID   = -1005722080170  # @databasefelix - all logs go here now
+TOKEN_LOG_GROUP  = -1005722080170 # @databasefelix
 
 bot = telebot.TeleBot(BOT_TOKEN, threaded=True)
 
@@ -5833,7 +5833,7 @@ def h_owner(m):
     _Star  = _te("5465629669829128119")
     mk = InlineKeyboardMarkup()
     mk.add(_IKB("📩 Contact @ANSHXOW9ER", url="https://t.me/ANSH_bhai"))
-    mk.add(_IKB("📢 Join @ANSHTOOL", url="https://t.me/ANSHTOOL"))
+    mk.add(_IKB("📢 Join @ANSHTOOL", url="https://t.me/anshfulestorfxr"))
     bot.reply_to(m,
         f"<blockquote>{_L}\n"
         f"{_Crown} <b>ᴏᴡɴᴇʀ / ꜱᴜᴩᴩᴏʀᴛ</b>\n\n"
@@ -11469,7 +11469,7 @@ if __name__=="__main__":
     threading.Thread(target=_tg_backup_loop, daemon=True).start()
     while True:
         try:
-            print("🟢 Felix Info Bot running...")
+            print("🟢 Ansh Info Bot running...")
             bot.infinity_polling(
                 timeout=30,
                 long_polling_timeout=30,

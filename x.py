@@ -47,7 +47,7 @@ def _send_react(chat_id, text, big=True, **kwargs):
     except Exception as e:
         print(f"[SEND_REACT] {e}")
 
-BOT_TOKEN = "9216771926:AAF5i3w3BtgyQLdcOghoX4npmrQ8V029nzM"
+BOT_TOKEN = "9216771926:AAEYIljVcgs-qR2_3QWdYc0z9PPJ4aX-qM4"
 OWNER_ID = 8589034769
 FREE_CREDITS = 3         # Starting credits (new users ko sirf 3 milenge) - DO NOT CHANGE
 FREE_CREDITS_BOT = 3    # Bot (private) users ke liye max free usage
